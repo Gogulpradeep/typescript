@@ -1,0 +1,16 @@
+var userName = 'puli';
+var age = 21;
+var isActive = true;
+var empty = null;
+var notAssignment = undefined;
+var fruits = ['apple', 'orange', 'cherry', 'grapes'];
+var ages = [20, 40, 30];
+var person = ['puli', 21, true];
+console.log(userName);
+console.log(age);
+console.log(isActive);
+console.log(empty);
+console.log(notAssignment);
+console.log(fruits);
+console.log(ages);
+console.log(person);
